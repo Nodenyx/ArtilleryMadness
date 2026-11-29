@@ -1,4 +1,4 @@
-##Central Networking Architecture: 
+##Central Networking Architecture:## 
 Using netcode, and unitys multiplayer play mode. 
 Client Server network topology.
 All synchronised objects are set to distributable ownership (this was a mistake I made due to not understanding the meaning of ownership at the time, in my topology it should have been none).
